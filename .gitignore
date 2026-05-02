@@ -1,0 +1,23 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Ray Tune / Lightning / Checkpoints logs
+ray_results/
+hpopt/
+lightning_logs/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# Large screening input (>100 MB GitHub file size limit; track via Git LFS if needed)
+predicting file.csv
