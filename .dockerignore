@@ -1,0 +1,18 @@
+# Exclude oversized screening input (568 MB) and docs from image build context; mount at runtime instead
+predicting file.csv
+My thesis_pdf.pdf
+assets/
+
+# Python / Jupyter / Git caches
+.git/
+.github/
+.gitignore
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+ray_results/
+hpopt/
+lightning_logs/
