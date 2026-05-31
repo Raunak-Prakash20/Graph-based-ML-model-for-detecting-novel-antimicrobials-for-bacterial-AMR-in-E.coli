@@ -1,0 +1,22 @@
+services:
+  predict:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: chemprop-amr-ecoli:2.2.2
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: ["python", "predict.py", "--help"]
+
+  notebook:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: chemprop-amr-ecoli:2.2.2
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root", "--NotebookApp.token="]
